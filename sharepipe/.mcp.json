@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sharepipe": {
+      "type": "http",
+      "url": "https://staging.sharepipe.dev/api/mcp"
+    }
+  }
+}

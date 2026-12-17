@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sharepipe",
+  "description": "SharePipe, the AI sales assistant for B2B sellers, inside Claude.",
+  "owner": { "name": "SharePipe" },
+  "plugins": [
+    {
+      "name": "sharepipe",
+      "description": "Work your pipeline from Claude: today's to-dos, replies, customers, follow-ups, prospecting and outreach, saved to your SharePipe records.",
+      "author": { "name": "SharePipe" },
+      "category": "productivity",
+      "source": "./sharepipe"
+    }
+  ]
+}
