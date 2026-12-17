@@ -1,7 +1,16 @@
 {
   "name": "sharepipe",
-  "description": "Work your pipeline from Claude: today's to-dos, replies, customers, follow-ups, prospecting and outreach, saved to your SharePipe records.",
+  "description": "Work your pipeline from Claude: today's to-dos, replies, customers, quotes, follow-ups, prospecting and outreach, saved to your SharePipe records.",
   "version": "0.1.0",
-  "author": { "name": "SharePipe" },
-  "keywords": ["sales", "crm", "prospecting", "outreach", "email"]
+  "author": {
+    "name": "SharePipe"
+  },
+  "keywords": [
+    "sales",
+    "crm",
+    "prospecting",
+    "outreach",
+    "email",
+    "quotes"
+  ]
 }
