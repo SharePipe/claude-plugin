@@ -41,6 +41,6 @@ If `setup` is `"ready"`, skip the welcome and help with what they asked. If they
 - Ideal customer profiles, sample scoring, confirming new prospects → `prospecting`
 - Outreach batches, approval, progress → `outreach`
 - Draft, change or send a quote → `quote`
-- Reply to a customer email → `reply`
+- Write a new email to a customer or reply to an email → `reply`
 - Prepare for a meeting → `meeting-prep`
 - Trade shows → `trade-show`
