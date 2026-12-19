@@ -1,13 +1,13 @@
 ---
 name: customers
-description: Look up the user's customers, leads, opportunities and contacts in SharePipe, with their history and next steps; show the pipeline; convert a lead into an opportunity. Use for "what's going on with <company>", "find <person>", "show my open opportunities", "how's my pipeline", "convert this lead", "who did I talk to at…".
+description: Look up, list and count the user's customers, leads, opportunities and contacts in SharePipe, with their history and next steps; show the pipeline; convert a lead into an opportunity. Use for "what's going on with <company>", "find <person>", "how many leads since <date>", "show my open opportunities", "how's my pipeline", "convert this lead", "who did I talk to at…".
 ---
 
 # Customers
 
 Follow the rules in the `sharepipe` skill.
 
-- Find records with `dispatch_readonly` › `search_records` (it matches record names; for a person, search their name or company). Open a company with `get_company` using its name or domain (accounts, leads, opportunities and contacts of that company, recent mail and notes, next steps).
+- Find records with `dispatch_readonly` › `search_records`: a keyword (part of a name, company, email or domain) finds them; no keyword lists them. For "how many", "which" and "since when" questions ("how many leads since January, by stage", "partners I added this month", "leads still to assess"), list with the type (leads, deals, companies, contacts) and filters: created or changed between two days, lead stage, status, customers or partners, and what the lists show (ICP, score, source, trade show, owner, the AI's verdict). Its totals and breakdowns count every match: report them, not the records you happened to read, and page with the offset for more. Talk about leads by the stage SharePipe shows (To assess, Contacting, Following up, Converted, Nurture, Dropped, Invalid). It comes with a card whose link opens that list; if the result says some filters aren't in the link, tell the user to set them in the list's column headers. Open a company with `get_company` using its name or domain (accounts, leads, opportunities and contacts of that company, recent mail and notes, next steps).
 - One lead, account or opportunity: `dispatch_readonly` › `record_summary` with the ID from `search_records` (stage, amount, last contact, next step, latest quote, recent updates; comes with a card).
 - "My pipeline" / "open opportunities": `dispatch_readonly` › `pipeline` (counts and amounts by stage, customers and partners apart, and the ones longest without contact). Point out the stalled ones and offer to draft a follow-up.
 - Answer the question first (status, last contact, next step, open quote or stage), then the two or three facts behind it. Dates in the user's time zone.
