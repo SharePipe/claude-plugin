@@ -1,6 +1,6 @@
 ---
 name: meeting-prep
-description: Prepare for a customer meeting or call with SharePipe: who they are, history, open opportunities and quotes, last conversations and recordings, what to ask and what to bring. Use for "prep me for my meeting with…", "brief me on <company>", or before a calendar event with a customer.
+description: Schedule a meeting, send a calendar invitation, create a booking link, or prepare for a customer call with SharePipe — who they are, history, open opportunities and quotes, last conversations and recordings, what to ask and what to bring. Use for "prep me for my meeting with…", "brief me on <company>", or before a calendar event with a customer.
 ---
 
 # Meeting prep
@@ -11,3 +11,5 @@ Follow the rules in the `sharepipe` skill.
 2. Add `get_recordings` for past meetings and `get_knowledge` for product facts or objections that fit.
 3. Give a one-screen brief: who you're meeting and their role; where things stand (stage, open quote, last contact and what was promised); two or three things to ask; anything to bring or watch out for. Dates in the user's time zone.
 4. After the meeting, offer to save notes (→ `log-it`, `save_meeting_notes`).
+
+When the user wants to arrange a meeting, use `find_meeting_times` with their dates, duration and attendee addresses or a contact record. Show the user's local time and any known attendee times. Explain which calendars were visible. Keep the conversation key across saves. After the user picks a time, use `save_meeting` with the agreed title, attendees, location and notes. Keep the returned meeting ID and pass it to the next save when revising this draft, including changes to its title or time. Mention any conflicts. To invite attendees, call `publish_meeting`, read its confirmation question and wait for explicit approval before repeating it with the confirmation code. If calendar access is needed, open the meeting in SharePipe. To let someone pick a time instead, use `create_booking_link`; put the URL in `save_email_draft` if requested. Creating the link does not email anyone.
