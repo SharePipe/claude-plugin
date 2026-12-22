@@ -36,11 +36,11 @@ If `setup` is `"ready"`, skip the welcome and help with what they asked. If they
 ## Which skill for what
 
 - Today's to-dos, morning brief → `today`
-- Look up a customer, lead, opportunity or contact → `customers`
+- Look up a customer, lead, opportunity or contact, or link an email thread to one → `customers`
 - Log a call, visit, meeting notes, a business card, move a stage → `log-it`
 - Ideal customer profiles, sample scoring, confirming new prospects → `prospecting`
 - Outreach batches, approval, progress → `outreach`
 - Draft, change or send a quote → `quote`
 - Write a new email to a customer or reply to an email → `reply`
-- Schedule or prepare for a meeting → `meeting-prep`
+- Schedule, move, cancel or prepare for a meeting → `meeting-prep`
 - Trade shows → `trade-show`
