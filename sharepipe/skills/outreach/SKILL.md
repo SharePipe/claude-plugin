@@ -12,3 +12,6 @@ Follow the rules in the `sharepipe` skill.
 - Some companies may be skipped (no email found, already contacted): say which and why, from the result.
 - **Progress:** `outreach_status` (optionally for one ICP). Lead with replies and drafts waiting for review; offer to open the review page (`open_url`) or to draft answers to replies (→ `reply` skill).
 - **Results:** `outreach_stats` counts emails sent, replies, bounces, opt-outs and leads for a date range (from and to days), by period, batch or ICP, with the latest replies. Test-mode emails are counted apart (test mode), not in the real numbers.
+
+- Use `find_contacts` first with the prospect ID, company name or domain. If several companies match, ask which one. Use the returned person IDs with `reveal_emails` for up to five people. No confirmation is needed. Report the email status and remaining monthly allowance.
+- Use `find_phone` to quote a lookup. Read the price and balance, wait for the user's yes, then repeat with the returned code. Ask again on a new quote. After a request, direct the user to People on the company panel.

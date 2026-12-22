@@ -12,7 +12,7 @@ Follow the rules in the `sharepipe` skill.
 - One lead, account or opportunity: `dispatch_readonly` › `record_summary` with the ID from `search_records` (stage, amount, last contact, next step, latest quote, recent updates; comes with a card).
 - "My pipeline" / "open opportunities": `dispatch_readonly` › `pipeline` (counts and amounts by stage, customers and partners apart, and the ones longest without contact). Point out the stalled ones and offer to draft a follow-up.
 - "How many emails did I send customers last month" / "who did I email most": `dispatch_readonly` › `count_emails` (business mail only, by period, received / sent, who they are, company and topic; the note says from when emails are indexed). Answer from its counts.
-- Their chats, projects, files, scans waiting to be confirmed, web form submissions or Do not contact list ("how many scans are waiting", "files from this week", "who's on my do-not-contact list"): `dispatch_readonly` › `find_items` with the `type`; its counts cover every match.
+- Their chats, projects, files, scans waiting to be confirmed, web form submissions or Do not contact list ("how many scans are waiting", "files from this week", "who's on my do-not-contact list"): `dispatch_readonly` › `find_items` with the type; its counts cover every match.
 - Answer the question first (status, last contact, next step, open quote or stage), then the two or three facts behind it. Dates in the user's time zone.
 - Several matches: list them briefly and ask which one; then use its ID.
 - Nothing found: say so and offer to add it (`add_account` / `add_contact` via the `log-it` skill).
