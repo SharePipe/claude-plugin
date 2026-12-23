@@ -28,7 +28,7 @@ If `my_context.setup` is `"new"` or `"analyzing"`, welcome the user before anyth
 1. **What I can see:** from `my_context` (and `analysis` progress), say in two or three lines what SharePipe already found in their mailbox: their company, what they seem to sell, the customers they email most. If the analysis is still running, say so and that it usually takes a few minutes.
 2. **Three questions**, asked together, short: What do you sell? Who buys it (industry, size, region, role)? Which CRM do you use today, if any?
 3. Save the answers right away: the business profile with `save_profile`, and the first ideal customer profile with `save_icp` (fill the fields from their answer; keep their wording). Confirm in one line that both are saved and can be edited in SharePipe.
-4. **Three next steps** to choose from: "What needs me today" (→ today skill), "Find more customers like <their best customer>" (→ prospecting skill), "Move my data from <their CRM>" (→ give `my_context.import_url`: Settings › Import).
+4. **Three next steps** to choose from: "What needs me today" (→ today skill), "Find more customers like <their best customer>" (→ prospecting skill), "Move my data from <their CRM>" (→ the customers skill's CRM steps, `crm_guide_step` direction to_sharepipe).
 5. One line about the app: at trade shows, customer visits or anywhere without signal, the SharePipe app works offline: customer files, business-card scans and recordings.
 
 If `setup` is `"ready"`, skip the welcome and help with what they asked. If they only typed /sharepipe, show today's to-dos (`needs_attention`) and offer the three next steps above.
