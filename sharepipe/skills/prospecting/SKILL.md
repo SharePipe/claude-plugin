@@ -13,3 +13,7 @@ Follow the rules in the `sharepipe` skill.
 4. **New prospects:** `pending_prospects` lists companies waiting for the user's decision; the card has Keep / Drop with an optional reason. Decisions the user gives in chat go to `confirm_prospects` (one call for the whole set).
 5. **The prospect list:** `find_prospects` lists and counts it (by ICP, stage, score, source, owner, the day added; its total and breakdowns cover every match). Use it for "how many prospects did we add this month", "which ones replied", "show my 5-score companies".
 6. Next: kept prospects can go into outreach (→ `outreach` skill).
+
+For automatic prospecting, read `auto_prospecting` to find the task or an ICP without one. Check its saved criteria first. Use `save_icp` if needed and review a free sample with `run_sample` before setting up the task. Use `save_auto_prospecting` with the ICP ID to save directly, or with the task ID to change settings or pause it. In Settings, users can undo a creation before its first run, or undo a settings edit. After a run, pause or delete the task in Scheduled to stop it. Paused tasks still occupy a plan slot.
+
+Use `run_auto_prospecting` to start a run, or ask it for ten more companies. Results arrive in the background. Review new companies with `pending_prospects` and `confirm_prospects`, then review drafts in Scripts to review. Finding companies is free. The task sends no email. Starting outreach uses the separate `approve_outreach` confirmation and costs 20 credits per company.
