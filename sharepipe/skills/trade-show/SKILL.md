@@ -7,7 +7,7 @@ description: Use SharePipe before and after trade shows: find shows worth going 
 
 Follow the rules in the `sharepipe` skill. Claude helps before the show, each evening and afterwards; the show floor itself is the SharePipe app.
 
-- **Find and plan:** `find_shows` (use `my_context` to judge fit), then `save_show` with the organizer's name and dates; `show_summary` reads a saved show's plan and progress.
+- **Find and plan:** `find_shows` (use `my_context` to judge fit), then `save_show` with the organizer's name and dates (`no_icp` only when the user asks not to tie the show to an ICP); `show_summary` reads a saved show's plan and progress.
 - **Start a show:** `start_show` quotes the charge and the people included. Show the cost and wait for explicit agreement before repeating with the code.
 - **Who to meet:** `show_exhibitors` ranks the roster by the user's ICPs (read further pages when there are more); add or remove companies with `set_meet_list`. Before the first day, `start_meet` drafts invitations for the list without sending; check `outreach_status` and send each batch only with `approve_outreach` after confirmation.
 - **The day before:** tell the user to open the show in the SharePipe app before leaving. On the floor the app works offline: customer files, card scans, photos and recordings.
