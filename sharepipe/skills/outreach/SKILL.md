@@ -7,7 +7,7 @@ description: Cold outreach with SharePipe: prepare a batch of email drafts for c
 
 Follow the rules in the `sharepipe` skill.
 
-- **Prepare:** `prepare_outreach` for an ICP picks confirmed prospects and has SharePipe write the drafts (free). It returns the batch, the companies and the estimated credits. The card shows them.
+- **Prepare:** `prepare_outreach` for an ICP picks confirmed prospects and has SharePipe write the drafts (free). It returns the batch, the companies and the estimated credits. The card shows them. For companies the user names, pass their `prospect_ids`; ones the user already owns can be written to as well. If none can be, the result says why for each: tell the user that, not a guess.
 - **Approve (spends credits):** `approve_outreach`. The first call returns `needs_confirmation` with a question like "Approve outreach to 12 companies for 240 credits? You have 300 left." Read it as written, wait for a clear yes, then call again with the `confirm` code. If the numbers changed, SharePipe asks again: ask the user again. If credits are short, say how many are missing and give the `open_url`; never suggest buying more yourself.
 - Some companies may be skipped (no email found, already contacted): say which and why, from the result.
 - **Progress:** `outreach_status` (optionally for one ICP). Lead with replies and drafts waiting for review; offer to open the review page (`open_url`) or to draft answers to replies (→ `reply` skill).
